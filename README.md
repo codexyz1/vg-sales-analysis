@@ -33,9 +33,9 @@ exploring sales trends, regional differences, and genre performance across decad
 
 ## Visuals
 ![Top 10 Games](visuals/top10_games.png)
-![Sales Trend by Year](visuals/sales_by_year.png)
-![Games per Genre](visuals/games_per_genre.png)
-![Sales Distribution by Genre](visuals/sales_distribution_genre.png)
+![Sales Trend by Year](visuals/sales_trend.png)
+![Games per Genre](visuals/games_by_genre.png)
+![Sales Distribution by Genre](visuals/genre_sales_distribution.png)
 ![Regional Sales by Genre](visuals/regional_heatmap.png)
 ![Regional Sales Trend](visuals/regional_sales_trend.png)
 
