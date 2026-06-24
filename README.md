@@ -1,52 +1,55 @@
-# Netflix Titles - Exploratory Data Analysis
+# Video Game Sales - Exploratory Data Analysis
 
-Exploratory data analysis on the Netflix Titles dataset from Kaggle,
-exploring content trends, ratings, genres, and more.
+Exploratory data analysis on the Video Game Sales dataset from Kaggle,
+exploring sales trends, regional differences, and genre performance across decades.
 
 ---
 
 ## Dataset
-- **Source:** [Netflix Movies and TV Shows - Kaggle](https://www.kaggle.com/datasets/shivamb/netflix-shows)
-- **Size:** 8,807 titles | 12 columns
+- **Source:** [Video Game Sales - Kaggle](https://www.kaggle.com/datasets/gregorut/videogamesales)
+- **Size:** 16,598 titles | 11 columns
 
 ---
 
 ## Questions Explored
-1. How many Movies vs TV Shows are there?
-2. Which countries produce the most content?
-3. What are the most common ratings?
-4. What are the most common genres?
-5. Which release years have the most content?
-6. Which months have the most content added?
-7. What are the most common durations?
+1. What are the top 10 best-selling games globally?
+2. How have global game sales trended over the years?
+3. Which genres have the most games released?
+4. How are sales distributed across different genres?
+5. How do regional sales compare across genres?
+6. How have sales trended over the years across all regions?
 
 ---
 
 ## Key Findings
-- **69.6%** of Netflix content is Movies, **30.4%** is TV Shows
-- **United States** dominates production with 2,818 titles, followed by India (972)
-- **TV-MA** is the most common rating with 3,207 titles
-- **International Movies** is the most common genre
-- **2018** was the peak year for content with 1,147 titles
-- **July** is the most active month for adding content
+- **Wii Sports** is the best-selling game of all time with 82.74M global sales
+- Global sales peaked around **2008-2009** before declining significantly
+- **Action** is the most released genre by a wide margin
+- **Platform** games have the highest median sales but also the most outliers
+- **North America** dominates sales across almost every genre
+- **Japan** shows a unique preference for **Role-Playing** games compared to other regions
 
 ---
 
 ## Visuals
-![Movies vs TV Shows](visuals/movies_vs_tv_shows.png)
-![Top Countries](visuals/top_countries_content.png)
+![Top 10 Games](visuals/top10_games.png)
+![Sales Trend by Year](visuals/sales_by_year.png)
+![Games per Genre](visuals/games_per_genre.png)
+![Sales Distribution by Genre](visuals/sales_distribution_genre.png)
+![Regional Sales by Genre](visuals/regional_heatmap.png)
+![Regional Sales Trend](visuals/regional_sales_trend.png)
 
 ---
 
 ## How to Run
 1. Clone the repo
-   git clone https://github.com/codexyz1/netflix-analysis.git
+   git clone https://github.com/codexyz1/vg-sales-analysis.git
 
 2. Install dependencies
    pip install -r requirements.txt
 
 3. Open the notebook
-   jupyter notebook netflix_analysis.ipynb
+   jupyter notebook notebooks/vg_sales.ipynb
 
 ---
 
